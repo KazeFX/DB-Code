@@ -92,16 +92,16 @@ INSERT INTO Dog (Name, OwnerId, BreedId)
 VALUE ('Luffsen', 2, 1);
 
 INSERT INTO Dog (Name, OwnerId, BreedId)
-VALUE ('Max', 2, 1);
+VALUE ('Lady', 2, 1);
 
 INSERT INTO Dog (Name, OwnerId, BreedId)
-VALUE ('Christoffer', 2, 4);
+VALUE ('Boko', 2, 4);
 
 INSERT INTO Dog (Name, OwnerId, BreedId)
-VALUE ('Johannes', 3, 2);
+VALUE ('Tassen', 3, 2);
 
 INSERT INTO Dog (Name, OwnerId, BreedId)
-VALUE ('Charlie', 1, 3);
+VALUE ('Momo', 1, 3);
 
 INSERT INTO Dog (Name, OwnerId, BreedId)
 VALUE ('Bella', 3, 2);
